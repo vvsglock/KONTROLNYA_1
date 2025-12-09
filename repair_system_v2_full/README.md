@@ -1,0 +1,1 @@
+# Repair Request System (PyQt6 + MySQL)\n\nRequirements:\n- Python 3.8+\n- PyQt6\n- mysql-connector-python\n- A running MySQL server and a database `repair_requests` (or change DB_CONFIG in db.py)\n\nRun: `python main.py`\nDefault admin: admin/admin\n
